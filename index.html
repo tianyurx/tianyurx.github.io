@@ -14,6 +14,13 @@ section{padding:56px 0;border-bottom:1px solid var(--rule)}.heading{margin-botto
 @media(max-width:960px){.hero{gap:4%;grid-template-columns: .78fr 1.22fr}.bio h1{font-size:62px}.game{grid-template-columns:1fr}.game img{height:215px}.navlinks{gap:17px}.buttons{gap:16px}.body{padding:19px}}
 @media(max-width:740px){.hero,.lead,.games,.prod,#all{grid-template-columns:1fr}.hero{gap:30px;padding:34px 0}.bio h1{font-size:clamp(45px,12vw,65px);margin:0 0 12px}.bio h1 br{display:none}.bio .label{margin-bottom:10px}.navlinks>a:not(:last-of-type){display:none}.navlinks{gap:14px}nav{padding:15px 0;gap:6px}.buttons{margin-top:18px}.brand{font-size:16px;gap:8px}.mark{font-size:17px;line-height:31px;width:31px;height:31px}section,footer{padding:35px 0}.lead{gap:18px;margin-top:24px}.prod{gap:14px}.game img{height:220px}.topline{top:9px;left:13px;right:12px}.btn{min-height:42px;padding:10px 14px}.foot{font-size:13px}.body p{font-size:15px}.body{padding:17px}.heading{margin-bottom:20px;gap:12px}#choices button{flex-basis:128px;padding:12px 6px}.game .copy{padding:19px}.row{gap:12px}.prod .links{align-items:center}footer a{overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.postcard{grid-column:1/-1;grid-template-columns:44% 1fr}
+.postcard img{max-height:none;min-height:0}
+.postcard .copy{padding:24px clamp(24px,4vw,54px)}
+.postcard .label{margin-bottom:10px}
+.postcard h3{font:normal clamp(32px,3.3vw,44px)/1.08 Georgia,serif}
+.postcard p{max-width:46ch;font-size:16px}
+@media(max-width:740px){.postcard{grid-template-columns:1fr}.postcard img{height:auto}.postcard .copy{padding:19px}}
 </style></head>
 <body><header class="dark" id="top"><div class="wrap"><nav><a class="brand" href="#top"><span class="mark">JZ</span>James Zhou</a><div class="navlinks"><a href="#games" data-zh="游戏">Games</a><a href="#tools" data-zh="产品与研究">Projects</a><a href="#contact" data-zh="联系我">Contact</a><button id="lang">中文</button></div></nav>
 <div class="hero"><div class="bio"><span class="label" data-zh="游戏设计与产品开发">Game design & product engineering</span><h1>James <br><em>Zhou</em></h1><p data-zh="我把故事做成可以玩的游戏，也为同时使用多个 AI 助手的开发者做工具。">I turn stories into playable games and build tools for developers working with AI agents.</p><div class="buttons"><a class="btn" href="#contact" data-zh="聊聊你的项目 ↘">Work with me ↘</a><a href="https://github.com/tianyurx">GitHub ↗</a></div></div>
@@ -47,6 +54,14 @@ section{padding:56px 0;border-bottom:1px solid var(--rule)}.heading{margin-botto
 <main class="wrap">
 <section id="games"><div class="row heading"><div><span class="label" data-zh="01 / Playrill · 网页游戏">01 / Playrill · Browser games</span><h2 data-zh="现在就能玩">Pick a game</h2></div><div class="links"><a href="https://playrill.app/" data-zh="浏览 Playrill ↗">Explore Playrill ↗</a><a href="https://apps.apple.com/us/app/swipeplay-arcade/id6841665854">App Store ↗</a></div></div>
 <div class="games">
+<a class="game postcard" href="studio/">
+<img loading="lazy" src="assets/postcard-dash.svg" width="620" height="304" alt="">
+<div class="copy">
+<span class="label" data-zh="Playrill Studio · 原创地理问答">Playrill Studio · Geography quiz</span>
+<h3>Postcard Dash</h3>
+<p data-zh="看三张明信片，猜猜画的是美国哪三个州。每看一条提示扣 1 分，你能拿满 9 分吗？">Can you name all three US states from the postcards alone? Go for nine points or trade a point for a clue.</p>
+<span class="green" data-zh="试玩英文版 →">Play the quiz →</span>
+</div></a>
 <a class="game" href="https://playrill.app/games/tintlab/"><img loading="lazy" src="assets/tint-lab.jpg" alt=""><div class="copy"><h3>Tint Lab</h3><p data-zh="把不同颜色的液体在试管间倒来倒去，直到每管只剩一种颜色。">Pour colors between flasks until each one holds a single shade.</p><span class="green" data-zh="开始解谜 ↗">Play the puzzle ↗</span></div></a>
 <a class="game" href="https://playrill.app/games/bubbleweir/"><img loading="lazy" src="assets/bubble-weir.jpg" alt=""><div class="copy"><h3>Bubble Weir</h3><p data-zh="瞄准发射，连起三个同色泡泡，在它们碰线之前清空棋盘。">Line up your shot. Match three bubbles and clear the board before they reach the line.</p><span class="green" data-zh="试玩游戏 ↗">Play the arcade game ↗</span></div></a></div>
 <div class="prod"><div><h3 data-zh="互动故事">Interactive stories</h3><p data-zh="首页可直接试玩两篇原创故事，也可以在 Playrill 上打开原版。">Play both short stories above, or open their original versions on Playrill.</p></div><div class="links"><a id="live0" href="https://playrill.app/stories/lighthouse-letter/" data-zh="灯塔来信 ↗">A Letter at the Lighthouse ↗</a><a id="live1" href="https://playrill.app/stories/midnight-cat-cafe/" data-zh="深夜猫咪咖啡馆 ↗">Midnight Cat Café ↗</a></div></div>
